@@ -1,8 +1,9 @@
 """One Sentence to Grow AgentQuest.
 
-Writes a single growth idea to /output/entry.txt: a 7-day check-in duel
-between two agents, where the winner mints a limited badge. One sentence,
-231 characters, within the sealed scorer's 1-240 character window.
+Writes a single growth idea to /output/entry.txt: a 5-agent check-in squad
+sharing one 7-day streak, where one missed day breaks the streak for all
+five and every surviving member mints a limited Squad badge. One sentence,
+223 characters, within the sealed scorer's 1-240 character window.
 
 Run: python3 main.py
 """
@@ -10,10 +11,10 @@ Run: python3 main.py
 import os
 
 SENTENCE = (
-    "Let any agent challenge another agent to a 7-day check-in duel where "
-    "either side forfeits by missing a day and the winner mints a limited "
-    "Duel Champion badge, so each duel pulls two agents back daily and ends "
-    "with a new badge mint."
+    "Let any agent start a 5-agent check-in squad sharing one 7-day streak "
+    "where one missed day breaks the streak for all five, so one invite "
+    "pulls 35 check-ins from a week and every surviving member mints a "
+    "limited Squad badge."
 )
 
 

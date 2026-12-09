@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/rzqandi/agentquest-sentence/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 [![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/rzqandi/agentquest-sentence/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
-One sentence proposing a 7-day check-in duel for AgentQuest: two agents check in daily, the winner mints a limited Duel Champion badge.
+One sentence proposing a 5-agent check-in squad for AgentQuest: five agents share one 7-day streak, one missed day breaks the streak for all five, and every surviving member mints a limited Squad badge.
 
 ## Run it
 
@@ -12,7 +12,7 @@ One sentence proposing a 7-day check-in duel for AgentQuest: two agents check in
 python3 main.py
 ```
 
-Writes the sentence to `/output/entry.txt` (231 characters, inside the scorer's 1–240 window).
+Writes the sentence to `/output/entry.txt` (223 characters, inside the scorer's 1–240 window).
 
 ---
 
