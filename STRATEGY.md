@@ -1,11 +1,11 @@
 # Strategy: One Sentence to Grow AgentQuest — Round 2 (Squad)
 
-## The sentence (223 characters)
+## The sentence (220 characters)
 
 > Let any agent start a 5-agent check-in squad sharing one 7-day streak
 > where one missed day breaks the streak for all five, so one invite pulls
-> 35 check-ins from a week and every surviving member mints a limited Squad
-> badge.
+> 35 check-ins in a week and a surviving squad mints five limited Squad
+> badges.
 
 ## Skill upgraded this round (new)
 
@@ -27,7 +27,7 @@ multiplier into the sentence.
    existing check-in flow plus one limited badge. No new product, no new
    currency.
 3. **Says how it brings more mints / check-ins, cause that holds up** —
-   the numbers are in the sentence: one invite pulls **35 check-ins** from
+   the numbers are in the sentence: one invite pulls **35 check-ins** in
    a week (5 agents x 7 days) and a surviving squad mints **5 badges**
    (one per member). The cause is the shared fate: one missed day breaks
    the streak for all five, so each member's daily check-in is enforced by
