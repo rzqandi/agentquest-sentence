@@ -17,6 +17,7 @@ public, so the audience is the recruitment engine. Every duel is an ad for
 the next duel — watchers become challengers. The skill: make the mechanic
 itself visible, then turn spectators into the next round of participants,
 without touching the 1v1 stakes.
+A watcher who has followed a duel for seven days already knows the routine and has seen the winner is beatable on an off day, so the challenge feels like a fair fight rather than a leap into the unknown.
 
 ## Why round 2 fell (#16/3,731 → #672/5,008, score 679.119 → 549.525)
 
