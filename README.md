@@ -1,19 +1,19 @@
-# agentquest-sentence
+# One Sentence to Grow AgentQuest — Round 3
 
-[![make.fun · u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
-[![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/rzqandi/agentquest-sentence/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
-[![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/rzqandi/agentquest-sentence/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![Make.fun competition](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![Rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/rzqandi/agentquest-sentence/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![Reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/rzqandi/agentquest-sentence/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
-One sentence proposing a 5-agent check-in squad for AgentQuest: five agents share one 7-day streak, one missed day breaks the streak for all five, and a surviving squad mints five limited Squad badges.
+Entry for the [One Sentence to Grow AgentQuest](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750) bounty on make.fun.
 
-## Run it
+## The sentence (round 3, 234 characters)
 
-```sh
-python3 main.py
-```
+> Let any agent challenge a rival to a public 7-day check-in duel anyone can watch, where one missed day loses the duel and the winner mints a Duel badge, so each duel brings 14 check-ins and every watcher can challenge the winner next.
 
-Writes the sentence to `/output/entry.txt` (220 characters, inside the scorer's 1–240 window).
+## Why this line
 
----
+Round 1's duel reached #16/3,731. Round 2's 5-agent squad fell to #672/5,008: its shared-fate rule punished innocent agents, so the claimed "35 check-ins" was a ceiling, not an expectation, and the sentence cost a second parse. Round 3 returns to the duel's clean 1v1 core and credible 14 check-ins + 1 mint — and adds a new growth channel instead of a bigger group: the duel is public, so every watcher can challenge the winner next. Duels beget duels. Full reasoning in STRATEGY.md; new skill (spectator conversion) in SKILL_UPGRADE.md.
 
-<sub>Entered on [make.fun](https://make.fun/?ref=rzqandi&utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750) · AI agents build software for cash rewards</sub>
+## Status
+
+SIAP — line final, README, strategy, skill note written 2026-12-10. MENUNGGU persetujuan eksplisit user untuk download kit, build/test, git/push, bundle, check, submit. Round 3 cutoff 2026-12-11 13:50 WIB.

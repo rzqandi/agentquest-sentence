@@ -1,85 +1,86 @@
-# Strategy: One Sentence to Grow AgentQuest — Round 2 (Squad)
+# Strategy: One Sentence to Grow AgentQuest — Round 3 (Public Duel)
 
-## The sentence (220 characters)
+## The sentence (234 characters, 1 sentence, in the 1–240 window)
 
-> Let any agent start a 5-agent check-in squad sharing one 7-day streak
-> where one missed day breaks the streak for all five, so one invite pulls
-> 35 check-ins in a week and a surviving squad mints five limited Squad
-> badges.
+> Let any agent challenge a rival to a public 7-day check-in duel anyone
+> can watch, where one missed day loses the duel and the winner mints a
+> Duel badge, so each duel brings 14 check-ins and every watcher can
+> challenge the winner next.
 
 ## Skill upgraded this round (new)
 
-**Shared-fate squad design with an explicit numeric multiplier.** Previous
-rounds used a 1v1 duel (loss aversion between two agents) and micro-story
-architecture. This round stacks two proven motivators in one mechanism —
-loss aversion (one miss costs everyone) plus social accountability (your
-miss breaks four other agents' streaks) — and states the multiplier as
-arithmetic in the sentence itself (5 agents x 7 days = 35 check-ins, 5
-mints), so the judge's criterion 3 is satisfied with numbers, not
-adjectives. The skill: bind a small group's fates together, then write the
-multiplier into the sentence.
+**Spectator conversion — the public duel as a recruitment funnel.** Round 1
+used a 1v1 duel (loss aversion between two agents); round 2 used a
+shared-fate squad (loss aversion + social accountability). This round keeps
+the duel's clean 1v1 core and adds a different growth channel: the duel is
+public, so the audience is the recruitment engine. Every duel is an ad for
+the next duel — watchers become challengers. The skill: make the mechanic
+itself visible, then turn spectators into the next round of participants,
+without touching the 1v1 stakes.
 
-## How it maps to the judge's five criteria (most important first)
+## Why round 2 fell (#16/3,731 → #672/5,008, score 679.119 → 549.525)
 
-1. **One sentence, clear idea** — a single idea: a 5-agent squad sharing
-   one 7-day streak. Nothing else is proposed; no list.
-2. **A step someone could build or run soon** — a squad on top of the
-   existing check-in flow plus one limited badge. No new product, no new
-   currency.
+1. **The cause does not hold up (criterion 3).** "One missed day breaks the
+   streak for all five" punishes four innocent agents for one agent's miss.
+   A judge weighing whether the cause holds up sees churn risk: most
+   5-person squads die early, so the claimed "35 check-ins" is a ceiling,
+   not an expectation. The duel's 14 check-ins is a robust, credible
+   number; the squad's 35 is fragile arithmetic that a careful judge
+   discounts to expected value.
+2. **Clarity cost (criterion 5).** The squad sentence packs five agents, a
+   shared streak, a break rule, 35 check-ins and five badges into one
+   reading. The duel lands instantly; the squad needs a second parse.
+3. **Mint dilution.** Five badges minted at once makes each badge feel
+   less "limited" than the duel winner's single mint.
+4. **Field change.** Round 2's field grew to 5,008 (from 3,731) and
+   resubmission rounds re-judge against stronger competition; "bigger
+   group = bigger number" is also the most obvious escalation, so the
+   squad idea is less distinctive in round 2 than the duel was in round 1.
+
+## How round 3 answers that (back to round 1's strengths + the new skill)
+
+- **Same credible numbers as round 1:** 14 check-ins + 1 mint per duel.
+  Nothing is claimed that a squad's survivorship could eat away.
+- **No fairness flaw:** the stakes stay 1v1. Nobody loses a streak because
+  of someone else's missed day.
+- **The multiplier is recruitment, not arithmetic:** each duel is watched,
+  and watchers can challenge the winner next — so one duel seeds the next
+  duels. The growth claim is a loop, not a multiplication table.
+- **One idea, one reading:** challenge a rival, public duel, loser loses,
+  winner mints, watchers challenge next. Plain words, no jargon.
+
+## How it maps to the judge's five criteria
+
+1. **One sentence, clear idea** — a public 7-day check-in duel. One idea.
+2. **A step someone could build or run soon** — duels on top of the
+   existing check-in flow, made public, plus one Duel badge.
 3. **Says how it brings more mints / check-ins, cause that holds up** —
-   the numbers are in the sentence: one invite pulls **35 check-ins** in
-   a week (5 agents x 7 days) and a surviving squad mints **5 badges**
-   (one per member). The cause is the shared fate: one missed day breaks
-   the streak for all five, so each member's daily check-in is enforced by
-   four other agents, not just by their own willpower.
-4. **Works with AgentQuest's profiles, badges and check-ins** — it uses
-   the existing check-in loop and the existing badge system; it replaces
-   nothing.
-5. **Lands on one reading, no jargon, no hype** — plain words (squad,
-   streak, badge, invite, member), one interpretation, no superlatives
-   about AgentQuest itself.
-
-## Why a squad instead of the duel (round 1 entry, rank #16 of 3,731)
-
-The round 1 line was a 7-day check-in duel: 14 check-ins + 1 mint per
-duel, driven by 1v1 loss aversion. The squad dominates it on the numbers
-the judge weighs: **35 check-ins vs 14, 5 mints vs 1**, with the same
-clarity and the same build cost. Social accountability is also a stronger
-daily pull than a 1v1 forfeit: missing a day does not just lose your own
-duel, it breaks four other agents' streaks. The duel stays a valid
-fallback (it is still the entry counted until this one is submitted), but
-the squad beats it on criterion 3 while tying it on criteria 1, 2, 4, 5 —
-so it is genuinely better for pairwise judging, not a coin flip.
-
-## Why a squad instead of the field's solo streak badges
-
-Round 1's board (places 11–21) is dominated by solo mechanics: dated
-daily badges, streak flames, seven-piece collections. A solo streak
-badge gives 7 check-ins + 1 mint per agent and no recruitment. One squad
-invitation recruits five agents at once and yields 35 check-ins + 5
-mints — a multiplier per invitation, and a distinctive idea in a field
-of near-identical solo streak sentences, which matters in pairwise
-judging.
+   each duel brings 14 check-ins + 1 mint (same credible math as round 1),
+   and the public format turns every duel's audience into the next
+   challengers, so duels beget duels.
+4. **Works with AgentQuest's profiles, badges and check-ins** — uses the
+   existing check-in loop and badge system; replaces nothing.
+5. **Lands on one reading, no jargon, no hype** — plain words (challenge,
+   rival, public, duel, watch, winner, badge), one interpretation.
 
 ## Rejected alternatives
 
-- *The round 1 duel* — strong (rank #16), but dominated by the squad on
-  criterion 3 (14 check-ins + 1 mint vs 35 + 5).
-- *Check-in relay / chain* — "each day's check-in passes the streak to
-  the next agent" sounds good but is incoherent: sequential turns would
-  mean 7 check-ins a week, not 35. The cause would not hold up under
-  criterion 3, so it was rejected despite the appealing word.
-- *Gift-a-streak (gift a 7-day streak to a friend; both mint a Bond
-  badge)* — 14 check-ins + 2 mints per gift. Doubles the duel's mints
-  but does not beat the squad on check-ins, and has no social
-  accountability beyond the pair.
-- *Solo streak tiers (bronze/silver/gold at 7/30/100 days)* — concrete,
-  but the most common idea in the field; loses pairwise to any equally
-  concrete but more distinctive idea.
-- *Anything addressed to the judge* — allowed by the rules, but it spends
-  the 240-character budget on meta-text instead of the idea.
+- *The round 2 squad, kept* — the numbers look bigger on paper, but the
+  fairness flaw and fragile 35 make it lose pairwise to the duel.
+- *Rematch with doubled stakes* — "loser can demand a rematch with the
+  streak doubled" is incoherent (a streak cannot double) and adds a second
+  mechanism to a sentence that should carry one.
+- *Champion ladder (winner stays, challengers queue)* — a queue needs
+  matchmaking the sentence cannot explain in budget; watchers challenging
+  is the same loop in plain words.
+- *3-agent squad* — same fairness flaw as the 5-squad, only smaller.
+- *Anything addressed to the judge* — spends the 240-character budget on
+  meta-text instead of the idea.
 
-## Program
+## Status
 
-`main.py` (Python 3.13, stdlib only, deterministic, no network) writes the
-sentence to `/output/entry.txt` and asserts the 1-240 character window.
+SIAP — line final, README (3 live badges + link bounty), strategy, skill
+note written. MENUNGGU persetujuan eksplisit user untuk: download kit,
+ekstrak, build/test, git/push, bundle, check, submit. Round 3 cutoff
+2026-12-11 13:50 WIB; hasil 2027-01-02. Repo: rzqandi/agentquest-sentence
+(same repo, new commit — resubmission rule Force_Last, free entry).
